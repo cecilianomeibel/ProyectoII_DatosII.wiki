@@ -5,3 +5,4 @@ La idea es que estos movimientos puedan realizarse de manera inteligente con un 
 
 
 ### Diagrama de Clases
+![diagrama de clases checkers](https://github.com/cecilianomeibel/ProyectoII_DatosII/blob/main/images/checkers%20cpp.png)
