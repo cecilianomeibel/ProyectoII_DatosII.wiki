@@ -16,6 +16,8 @@
 
 ### Kevin Lobo Juarez
 
+### Nicol Otárola Porras
+
 ### Fecha de entrega:
 
 ### Miércoles 26 de octubre de 2022
